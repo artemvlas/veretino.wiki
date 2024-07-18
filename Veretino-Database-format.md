@@ -26,7 +26,7 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 **Total Size**: the total size of the files for which checksums were calculated. If not all files are present on disk during a database update, their size is not taken into account. The program does not use this value (as well as the **Total Checksums** value) to display the Database Status, but calculates it based on the availability and current size of files at the time of parsing.
 
 ## Body (Main Data)
-This Object (Dictionary) contains a list of value pairs.\
+This Object (Dictionary) contains the main calculated data.\
 The key is the path to the file (relative to the working folder). The corresponding value is its checksum.
 
 ## Additional Object (optional)
