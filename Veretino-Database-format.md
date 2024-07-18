@@ -1,5 +1,5 @@
 The Veretino database is a JSON-formatted text file with a _.ver_ or _.ver.json_ extension.\
-It is based on an Array of json Objects (dictionaries), of which there must be at least two.
+It is based on an Array of json Objects (Dictionaries), of which there must be at least two.
 
 [<img align="left" src="https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png" alt="drawing" width="200">](https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png)
 
@@ -19,11 +19,18 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 
 **Hash Algorithm**: the algorithm that was used to calculate the list of checksums. It is the same for the entire list of files. If this key is missing, the program will try to determine it automatically based on the length of the first checksum string.
 
-**Ignored/Included**: the value contains a list of file extensions that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
+**Ignored/Included**: the value contains a string listing file extensions (separated by spaces or commas) that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
 
 **WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the working folder is assigned to the current one, where the database file is located. If this key is present and contains a valid folder path, then this will be considered the working folder.
 
 **Total Size**: the total size of the files for which checksums were calculated. If not all files are present on disk during a database update, their size is not taken into account. The program does not use this value (as well as the **Total Checksums** value) to display the Database Status, but calculates it based on the availability and current size of files at the time of parsing.
 
 ## Body (Main Data)
-This Object (Dictionary) contains a list of value pairs. The key is the path to the file (relative to the working folder). The corresponding value is its checksum.
+This Object (Dictionary) contains a list of value pairs.\
+The key is the path to the file (relative to the working folder). The corresponding value is its checksum.
+
+## Additional Object (optional)
+If unreadable files appear (for example, due to lack of access permissions), the “Unreadable files” key is added to the third Object.\
+It is assigned a json array with a list of paths to these files.\
+It is also possible to place other additional data here by adding new keys to a third object.\
+If there is no need to store such information, this object also does not need to be created.
