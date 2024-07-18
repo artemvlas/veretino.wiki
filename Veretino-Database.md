@@ -22,7 +22,7 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 
 **Ignored/Included**: the value contains a string listing file extensions (separated by spaces or commas) that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
 
-**WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the working folder is assigned to the current one, where the database file is located. If this key is present and contains a valid folder path, then this will be considered the working folder.
+**WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the working folder will be assigned to the parent folder of the database file. If this key is present and contains a valid folder path, then this will be considered the working folder.
 
 **Total Size**: the total size of the files for which checksums were calculated. If any files from the list are not on disk during a database update, their size will not be taken into account. The program does not use this value to display the Database Status, but calculates a new one based on the current size of the available files.
 
