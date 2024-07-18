@@ -1,3 +1,4 @@
+# Format
 The Veretino database is a JSON-formatted text file with a _.ver_ or _.ver.json_ extension.\
 It is based on an Array of json Objects (Dictionaries), of which there must be at least two.
 
