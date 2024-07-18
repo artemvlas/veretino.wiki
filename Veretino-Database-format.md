@@ -20,3 +20,5 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 **Hash Algorithm**: the algorithm that was used to calculate the list of checksums. It is the same for the entire list of files. If this key is missing, the program will try to determine it automatically based on the length of the first checksum string.
 
 **Ignored/Included**: the value contains a list of file extensions that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
+
+**WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the working folder is assigned to the current one, where the database file is located. If this key is present and contains a valid folder path, then this will be considered the working folder.
