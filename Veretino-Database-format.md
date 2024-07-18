@@ -16,4 +16,5 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 
 # Header (Metadata)
 **DateTime**: the value contains timestamps when the database was created, updated, and verified.
+
 **Ignored/Included**: the value contains a list of file extensions that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
