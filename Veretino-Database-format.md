@@ -23,7 +23,7 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 
 **WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the working folder is assigned to the current one, where the database file is located. If this key is present and contains a valid folder path, then this will be considered the working folder.
 
-**Total Size**: the total size of the files for which checksums were calculated. If any files from the list are not on disk during a database update, their size will not be taken into account. The program does not use this value (as well as the **Total Checksums** value) to display the Database Status.
+**Total Size**: the total size of the files for which checksums were calculated. If any files from the list are not on disk during a database update, their size will not be taken into account. The program does not use this value to display the Database Status, but calculates a new one based on the current size of the available files.
 
 ## Body (Main Data)
 This Object (Dictionary) contains the main calculated data.\
