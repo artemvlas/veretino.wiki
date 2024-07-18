@@ -8,7 +8,10 @@ which contains metadata: timestamps, filtering rules, working folder path, etc.
 2. The second Object contains the **Main Data**:\
 a list of file paths and the corresponding checksums.
 3. The third Object is **optional** and is added when additional data needs to be written.\
-For example, a list of Unreadable files./
+For example, a list of Unreadable files.
+
+\
+If the formatting is respected, the content can be edited in a text editor, although this is not recommended.
 
 
 
