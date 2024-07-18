@@ -11,7 +11,7 @@ a list of file paths and the corresponding checksums.
 For example, a list of Unreadable files.
 
 \
-If the formatting is respected, the content can be edited in a text editor, although this is not recommended.
+If the formatting is respected, the content can be edited in a text editor, although this is not recommended.\
 _If you decide to edit this file manually, be sure to make a backup copy first._
 
 ## Header (Metadata)
@@ -24,3 +24,6 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 **WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the working folder is assigned to the current one, where the database file is located. If this key is present and contains a valid folder path, then this will be considered the working folder.
 
 **Total Size**: the total size of the files for which checksums were calculated. If not all files are present on disk during a database update, their size is not taken into account. The program does not use this value (as well as the **Total Checksums** value) to display the Database Status, but calculates it based on the availability and current size of files at the time of parsing.
+
+## Body (Main Data)
+This Object (Dictionary) contains a list of value pairs. The key is the path to the file (relative to the working folder). The corresponding value is its checksum.
