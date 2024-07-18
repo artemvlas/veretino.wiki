@@ -30,7 +30,8 @@ This Object (Dictionary) contains a list of value pairs.\
 The key is the path to the file (relative to the working folder). The corresponding value is its checksum.
 
 ## Additional Object (optional)
-If unreadable files appear (for example, due to lack of access permissions), the “Unreadable files” key is added to the third Object.\
-It is assigned a json array with a list of paths to these files.\
+If unreadable files appear (for example, due to lack of access permissions), the “Unreadable files” key is added to the third Object.
+It is assigned a json array with a list of paths to these files.
+
 It is also possible to place other additional data here by adding new keys to a third object.\
 If there is no need to store such information, this object also does not need to be created.
