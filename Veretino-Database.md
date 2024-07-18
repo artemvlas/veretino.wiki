@@ -1,4 +1,4 @@
-# Format
+## Format
 The Veretino database is a JSON-formatted text file with a _.ver_ or _.ver.json_ extension.\
 It is based on an Array of json Objects (Dictionaries), of which there must be at least two.
 
@@ -15,7 +15,7 @@ For example, a list of Unreadable files.
 If the formatting is respected, the content can be edited in a text editor, although this is not recommended.\
 _If you decide to edit this file manually, be sure to make a backup copy first._
 
-## Header (Metadata)
+### 1. Header (Metadata)
 **DateTime**: the value contains timestamps when the database was created, updated, and verified.
 
 **Hash Algorithm**: the algorithm that was used to calculate the list of checksums. It is the same for the entire list of files. If this key is missing, the program will try to determine it automatically based on the length of the first checksum string.
@@ -26,11 +26,11 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 
 **Total Size**: the total size of the files for which checksums were calculated. If any files from the list are not on disk during a database update, their size will not be taken into account. The program does not use this value to display the Database Status, but calculates a new one based on the current size of the available files.
 
-## Body (Main Data)
+### 2. Body (Main Data)
 This Object (Dictionary) contains the main calculated data.\
 The key is the path to the file (relative to the working folder). The corresponding value is its checksum.
 
-## Additional Object (optional)
+### 3. Additional Object (optional)
 If unreadable files appear (for example, due to lack of access permissions), the “Unreadable files” key is added to the third Object.
 It is assigned a json array with a list of paths to these files.
 
