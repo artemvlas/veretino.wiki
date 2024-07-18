@@ -1,7 +1,7 @@
 The Veretino database is a JSON-formatted text file with a _.ver_ or _.ver.json_ extension.\
 It is based on an Array of json Objects (dictionaries), of which there must be at least two.
 
-<img align="left" src="https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png" alt="drawing" width="200">
+[<img align="left" src="https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png" alt="drawing" width="200">](https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png)
 
 1. The first Object is the **Header**,\
 which contains metadata: used algorithm, timestamps, filtering rules, working folder path, etc.
