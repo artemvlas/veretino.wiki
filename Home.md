@@ -4,5 +4,5 @@ Veretino is an application for verifying the integrity of data sets: folders or 
 The main purpose of this program is to be a simple tool that helps to make sure that the stored or transferred data meets our expectations.
 
 ## Basic Concepts
-[[Veretino Database | Veretino-Database]]
+[[Veretino Database | Veretino-Database]]\
 [[File Item | File-Item]]
