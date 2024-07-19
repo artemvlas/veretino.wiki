@@ -3,29 +3,29 @@ The [[Veretino database | Veretino-Database]] stores the relative paths where fi
 ## Status
 Each file item has a certain status, which is displayed in the Status column. Based on this status, user can perform certain actions with a file item, as well as receive relevant information.
 
-**ready...**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/notchecked.svg" width="16"> **ready...**\
 The file is available for verification, which has not yet been done.
 
-**match**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/matched.svg" width="16"> **match**\
 The file was successfully verified (the calculated checksum matched the one stored in the database).
 
-**not match**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/mismatched.svg" width="16"> **not match**\
 The calculated checksum did not match the one in the database (the current file data is different).
 
-**new file**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/new.svg" width="16"> **new file**\
 A file was found in the working folder that was not there before.
 
-**missing**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/missing.svg" width="16"> **missing**\
 The database contains the path to a file that is not currently on disk.
 
-**ureadable**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unknown.svg" width="16"> **ureadable**\
 This marks files that could not be read when trying to create a checksum. Probably, no read permissions.
 
-**added**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/added.svg" width="16"> **added**\
 The file that was added to the database along with its checksum.
 
-**removed**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/removed.svg" width="16"> **removed**\
 "Missing" file items can be cleared by the user. After that, they are marked as "removed".
 
-**updated**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/update.svg" width="16"> **updated**\
 Mismatched checksums can be updated by the user. Such file items have the "updated" status.
