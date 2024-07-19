@@ -29,3 +29,12 @@ The file that was added to the database along with its checksum.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/update.svg" width="16"> **updated**\
 Mismatched checksums can be updated by the user. Such file items have the "updated" status.
+
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/queued.svg" width="16"> **queued**\
+The file has been added to the queue for checksum calculation.
+
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/processing.svg" width="16"> **calculating...**\
+A new checksum is currently being calculated.
+
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/processing.svg" width="16"> **verifying...**\
+A checksum is currently being calculated to check against the one in the database.
