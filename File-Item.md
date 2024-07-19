@@ -22,7 +22,7 @@ The database contains the path to a file that is not currently on disk.
 This marks files that could not be read when trying to create a checksum. Probably, no read permissions.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/added.svg" width="16"> **added**\
-The file that was added to the database along with its checksum.
+The newly added file item with checksum.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/removed.svg" width="16"> **removed**\
 "Missing" file items can be cleared by the user. After that, they are marked as "removed".
