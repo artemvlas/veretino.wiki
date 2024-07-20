@@ -1,7 +1,7 @@
 The [[Veretino database | Veretino-Database]] stores the relative paths where files are located in the "working" folder. These paths are the main elements of the database: File Items. Each File Item is assigned its corresponding values: Size, Status, Checksum, ReChecksum.
 
 ## Size
-File size at the time of opening (parsing) the database. In database view mode, the program does not monitor file changes in real time. Therefore, the assigned size remains unchanged until the next time the list is opened.
+The size of the file associated with the Item. The database does not store this value. The program receives the current value from the file system while opening (parsing) a list of files. In database view mode, the program does not monitor file changes in real time. Therefore, the assigned size remains unchanged until the next time the list is opened.
 
 ## Status
 Each file item has a certain status, which is displayed in the Status column. Based on this status, user can perform certain actions with a file item, as well as receive relevant information.
