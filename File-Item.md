@@ -47,4 +47,4 @@ A checksum is currently being calculated to check against the one in the databas
 The checksum that was calculated for this file and added to the database.
 
 ## ReChecksum
-If during verification the newly calculated checksum does not match the stored one, it is displayed in the ReChecksum column. It can be used to update the stored one. If this is not done, the ReChecksum will not be saved.
+If during verification the newly calculated checksum does not match the stored one, it is displayed in the ReChecksum column. The ReChecksum can be used to update the stored one. If this is not done, the ReChecksum will not be saved.
