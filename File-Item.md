@@ -13,10 +13,11 @@ The file was successfully verified (the calculated checksum matched the one stor
 The calculated checksum did not match the one in the database (the current file data is different).
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/new.svg" width="16"> **new file**\
-A file was found in the working folder that was not there before.
+A file that is not in the database but is present in the working folder.\
+If the database has filtering configured, then all new files must meet the conditions of this filter. Other files are ignored.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/missing.svg" width="16"> **missing**\
-The database contains the path to a file that is not currently on disk.
+The database contains the unavailable file path: the file has been moved or is not currently on disk.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unknown.svg" width="16"> **ureadable**\
 This marks files that could not be read when trying to create a checksum. Probably, no read permissions.
