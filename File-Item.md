@@ -1,5 +1,8 @@
 The [[Veretino database | Veretino-Database]] stores the relative paths where files are located in the "working" folder. These paths are the main elements of the database: File Items. Each File Item is assigned its corresponding values: Size, Status, Checksum, ReChecksum.
 
+## Size
+File size at the time of opening (parsing) the database. The program does not monitor file changes in real time. Therefore, the assigned size remains unchanged until the next time the list is opened.
+
 ## Status
 Each file item has a certain status, which is displayed in the Status column. Based on this status, user can perform certain actions with a file item, as well as receive relevant information.
 
@@ -39,3 +42,9 @@ A new checksum is currently being calculated.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/processing.svg" width="16"> **verifying...**\
 A checksum is currently being calculated to check against the one in the database.
+
+## Checksum
+The checksum that was calculated for this file and added to the database.
+
+## ReChecksum
+If during verification the newly calculated checksum does not match the stored one, it is displayed in the ReChecksum column. It can update the stored checksum.
