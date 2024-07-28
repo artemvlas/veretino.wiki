@@ -29,7 +29,7 @@ This marks files that could not be read when trying to create a checksum. Probab
 The newly added file item with checksum.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/removed.svg" width="16"> **removed**\
-"Missing" file items can be cleared by the user. After that, they are marked as "removed".
+The File Item removed from the list. This could be a user-deleted "Missing" item, or the queued one that became unavailable during the adding process.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/update.svg" width="16"> **updated**\
 Mismatched checksums can be updated by the user. Such file items have the "updated" status.
