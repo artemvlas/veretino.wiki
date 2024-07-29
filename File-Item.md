@@ -22,7 +22,7 @@ If the database has filtering configured, then all new files must meet the condi
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/missing.svg" width="16"> **missing**\
 The database contains the unavailable file path: the file has been moved or is not currently on disk.
 
-<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unknown.svg" width="16"> **ureadable**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unreadable.svg" width="16"> **unreadable**\
 Failed to read this file: no access or disk error. Data integrity verification for this Item is not available.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/added.svg" width="16"> **added**\
