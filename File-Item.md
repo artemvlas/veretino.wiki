@@ -23,7 +23,7 @@ If the database has filtering configured, then all new files must meet the condi
 The database contains the unavailable file path: the file has been moved or is not currently on disk.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unknown.svg" width="16"> **ureadable**\
-This marks files that could not be read when trying to create a checksum. Probably, no read permissions.
+Failed to read this file: no access or disk error. The integrity of this file is not verifiable.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/added.svg" width="16"> **added**\
 The newly added file item with checksum.
