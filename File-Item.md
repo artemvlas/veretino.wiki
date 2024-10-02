@@ -11,7 +11,9 @@ The file is available for verification, which has not yet been done.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/outdated.svg" width="16"> **ready... (modif.)**\
 The same, but the file modification date (according to the file system) has been changed.
-Such files most likely have checksums that are different from those stored. They can be checked separately without doing a full verification.
+
+Such files are more likely to have been changed and therefore, during verification, will have checksums that are different from those stored.
+For convenience, they can be checked separately, without doing a full verification.
 
 Checking the date modified is performed during db parsing if the "Consider Date Modified" option is enabled in the settings.
 An additional condition for assigning this Status is either the absence of a database update date (it has never been updated), or the presence of a stored Verification date (activated by enabling the corresponding setting and performing a full verification).
@@ -29,9 +31,6 @@ If the database has filtering configured, then all new files must meet the condi
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/missing.svg" width="16"> **missing**\
 The database contains the unavailable file path: the file has been moved or is not currently on disk.
 
-<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unreadable.svg" width="16"> **unreadable**\
-Failed to read this file: no access or disk error. Data integrity verification for this Item is not available.
-
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/added.svg" width="16"> **added**\
 The newly added file item with checksum.
 
@@ -40,6 +39,12 @@ The File Item removed from the list. This could be a user-deleted "Missing" item
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/update.svg" width="16"> **updated**\
 Mismatched checksums can be updated by the user. Such file items have the "updated" status.
+
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/locked.svg" width="16"> **no permissions**\
+The file does not have read permissions for the current user. Data integrity verification for this Item is not available.
+
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unreadable.svg" width="16"> **read error**\
+Failed to read this file due to disk or file system error.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/queued.svg" width="16"> **queued**\
 The file has been added to the queue for checksum calculation.
