@@ -16,7 +16,7 @@ Such files are more likely to have been changed and therefore, during verificati
 For convenience, they can be checked separately, without doing a full verification.
 
 Checking the date modified is performed during db parsing if the "Consider Date Modified" option is enabled in the settings.
-An additional condition for assigning this Status is either the absence of a database update date (it has never been updated), or the presence of a stored Verification date (activated by enabling the corresponding setting and performing a full verification).
+An additional condition for assigning this Status is either the DB has never been updated, or the presence of a stored Verification date (activated by enabling the corresponding setting and performing a full verification).
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/matched.svg" width="16"> **match**\
 The file was successfully verified (the calculated checksum matched the one stored in the database).
