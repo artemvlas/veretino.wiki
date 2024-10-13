@@ -20,6 +20,9 @@ _If you decide to edit this file manually, be sure to make a backup copy first._
 
 **Hash Algorithm**: the algorithm that was used to calculate the list of checksums. It is the same for the entire list of files. If this key is missing, the program will try to determine it automatically based on the length of the first checksum string.
 
+**Flags**: the value stores additional Attributes. In the current version (0.5.0) there is only one flag available: **const**. It is added if the "Deny Changes" option was enabled when creating the DB. If this flag is present, Veretino will define this db as read-only and disable the modification functionality.
+If you need to be able to change the database, you can remove this flag in any text editor.
+
 **Ignored/Included**: the value contains a string listing file extensions (separated by spaces or commas) that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
 
 **WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the parent folder of the database file will become the working folder. If this key is present and contains a valid folder path, then it will be considered the working folder.
