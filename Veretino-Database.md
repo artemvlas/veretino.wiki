@@ -16,16 +16,18 @@ If the formatting is respected, the content can be edited in a text editor, alth
 _If you decide to edit this file manually, be sure to make a backup copy first._
 
 ### Header (Metadata)
-**DateTime**: the value contains timestamps when the database was created, updated, and verified.
+**DateTime**: the value contains timestamps, separated by commas and spaces, when the database was created, updated, and verified. Format: _"Definition: Year/Month/Day Hours:Minutes"_
+
+For example, _"Created: 2021/03/27 08:53, Updated: 2023/11/09 22:29"_
 
 **Hash Algorithm**: the algorithm that was used to calculate the list of checksums. It is the same for the entire list of files. If this key is missing, the program will try to determine it automatically based on the length of the first checksum string.
 
-**Flags**: the value stores additional Attributes. In the current version (0.5.0) there is only one flag available: **const**. It is added if the "Deny Changes" option was enabled when creating the DB. If this flag is present, Veretino will define this db as read-only and disable the modification functionality.
+**Flags**: the value stores additional Attributes. In the current version (0.5.1) there is only one flag available: **const**. It is added if the "Deny Changes" option was enabled when creating the DB. If this flag is present, Veretino will define this db as read-only and disable the modification functionality.
 If you need to be able to change the database, you can remove this flag in any text editor.
 
-**Ignored/Included**: the value contains a string listing file extensions (separated by spaces or commas) that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If this key is not in the Header, then the filtering rules for this database are not applied.
+**Ignored/Included**: the value contains a string listing file extensions (separated by spaces or commas) that were respectively ignored or included in the database. New files can only be added to this database based on this filter. If there is no such key in the Header, then the filtering rules for this database are not applied.
 
-**WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the parent folder of the database file will become the working folder. If this key is present and contains a valid folder path, then it will be considered the working folder.
+**WorkDir**: if this key is missing or has the value "Current" (or any other string that does not contain '/' symbol), then the parent folder of the database file will be considered the working folder. If this key is present and contains a valid folder path, then it will be considered.
 
 **Total Size**: the total size of the files for which checksums were calculated. If any files from the list are not on disk during a database update, their size will not be taken into account. The program does not use this value to display the Database Status, but calculates a new one based on the current size of the available files.
 
