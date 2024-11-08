@@ -1,5 +1,6 @@
 ## Format
 The Veretino database is a JSON-formatted text file with **_.ver_** or **_.ver.json_** extension.\
+This file is placed in the root of the [[working folder | Working-Folder]] (_by default_) and contains a list of paths, checksums and various metadata.\
 It is based on an Array of json Objects (Dictionaries), of which there must be at least two.
 
 [<img align="left" src="https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png" alt="drawing" width="200">](https://github.com/artemvlas/veretino/blob/main/screenshots/veretino_db_format_example.png)
@@ -36,7 +37,9 @@ It is acceptable to add new keys if necessary. The condition is that it must be 
 ### Body (Main Data)
 This Object (Dictionary) contains the main calculated data.\
 The key is the path to the file (relative to the working folder). The corresponding value is its checksum.\
+The list can contain checksums of only one type: calculated by the same hash algorithm.\
 Based on this data, [[File Items | File-Item]] are created.
+
 
 ### Additional Object (optional)
 If unreadable files appear (for example, due to lack of access permissions), the “Unreadable files” key is added to the third Object.
