@@ -43,6 +43,14 @@ Mismatched checksums can be updated by the user. Such file items have the "updat
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/locked.svg" width="16"> **no permissions**\
 The file does not have read permissions for the current user. Data integrity verification for this Item is not available.
 
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/imported.svg" width="16"> **imported**\
+The checksum was imported from an existing [[Branch | Branch]] or digest file.\
+Data integrity has not yet been checked in the current session. The Item is ready for verification, just like one with the **'ready'** status.
+
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/moved.svg" width="16"> **moved**\
+If both new and missing paths were discovered during parsing, it becomes possible to analyze the probable movement of items.\
+If the newly calculated checksum is already among the missing items, the item will be considered _'moved'_, and the previously missing item will receive the **'moved out'** status.
+
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/unreadable.svg" width="16"> **read error**\
 Failed to read this file due to disk or file system error.
 
