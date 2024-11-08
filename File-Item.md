@@ -32,7 +32,8 @@ If the database has filtering configured, then all new files must meet the condi
 The database contains the unavailable file path: the file has been moved or is not currently on disk.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/added.svg" width="16"> **added**\
-The newly added file item with checksum.
+The newly added file item with checksum.\
+It is assumed that such a file does not require additional verification.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/removed.svg" width="16"> **removed**\
 The File Item removed from the list. This could be a user-deleted "Missing" item, or the queued one that became unavailable during the adding process.
