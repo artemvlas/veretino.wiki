@@ -1,6 +1,6 @@
 ## Format
 The Veretino database is a JSON-formatted text file with **_.ver_** or **_.ver.json_** extension.\
-(_Since version 0.6.0 the **.ver** file is compressed: internally it is a zip archive containing a JSON file.)_\
+(_Since version 0.6.0 the **.ver** file is compressed: internally it is a zip archive containing the JSON)_\
 This file is placed in the root of the [[working folder | Working-Folder]] (_by default_) and contains a list of paths, checksums and various metadata.\
 It is based on an Array of json Objects (Dictionaries), of which there must be at least two.
 
