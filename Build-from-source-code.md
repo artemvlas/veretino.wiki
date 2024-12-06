@@ -1,3 +1,10 @@
+### Dependencies
+_Since v0.6.0 compression of db files has been added._\
+To build new versions, linking the [QMicroz](https://github.com/artemvlas/qmicroz) library is required.\
+Arch Linux (and similar) users can simply run the installation script for this library.\
+On Windows (and other OS) need to build and link the library manually (this is, however, trivial).
+
+### Build
 * Download and extract the source code or type in the terminal:
 
       git clone https://github.com/artemvlas/veretino
