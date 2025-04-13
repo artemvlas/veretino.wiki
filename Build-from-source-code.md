@@ -5,9 +5,9 @@ Arch Linux (and similar) users can simply run the installation script for this l
 On Windows (and other OS) need to build and link the library manually (this is, however, trivial).\
 _For example, on Windows just put the built libqmicroz.dll file in the "veretino/libs" folder._
 
-On Ubuntu additionally a Qt5Svg package is required:
+On Ubuntu the packages are required:
 ```
-sudo apt install libqt5svg5-dev
+sudo apt install build-essential cmake qtbase5-dev libqt5svg5-dev
 ```
 
 ### Build
