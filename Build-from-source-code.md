@@ -10,11 +10,11 @@ sudo apt install build-essential cmake qtbase5-dev libqt5svg5-dev
 ```
 
 ### Build
-* Download and extract the source code or type in the terminal:
+* Download the source code with submodules:
 
       git clone --recursive https://github.com/artemvlas/veretino
 
-* execute 'scripts/make_install.sh' [tested on Arch Linux]
+* execute 'scripts/make_install.sh'
 * Or do it yourself:
 
       mkdir build
