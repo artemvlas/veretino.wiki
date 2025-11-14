@@ -46,7 +46,7 @@ The file does not have read permissions for the current user. Data integrity ver
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/imported.svg" width="16"> **imported**\
 The checksum was imported from an existing [[Branch | Branch]] or digest file.\
-Data integrity has not yet been checked in the current session. The Item is ready for verification, just like one with the **'ready'** status.
+Data integrity has not yet been checked in the current session. The Item is ready for verification, just like one with the **'unchecked'** status.
 
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/moved.svg" width="16"> **moved**\
 If both new and missing paths were discovered during parsing, it becomes possible to analyze the probable movement of items.\
