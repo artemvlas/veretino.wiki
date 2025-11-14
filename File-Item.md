@@ -6,10 +6,10 @@ The size of the file associated with the Item. The database does not store this 
 ## Status
 Each file item has a certain status, which is displayed in the Status column. Based on this status, user can perform certain actions with a file item, as well as receive relevant information.
 
-<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/notchecked.svg" width="16"> **ready...**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/notchecked.svg" width="16"> **unchecked**\
 The file is available for verification, which has not yet been done.
 
-<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/outdated.svg" width="16"> **ready... (modif.)**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/outdated.svg" width="16"> **modified**\
 The same, but the file modification date (according to the file system) has been changed.
 
 Such files are more likely to have been changed and therefore, during verification, will have checksums that are different from those stored.
@@ -24,7 +24,7 @@ The file was successfully verified (the calculated checksum matched the one stor
 <img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/mismatched.svg" width="16"> **not match**\
 The calculated checksum did not match the one in the database (the current file data is different).
 
-<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/new.svg" width="16"> **new file**\
+<img src="https://github.com/artemvlas/veretino/blob/main/res/icons/generic/new.svg" width="16"> **new**\
 A file that is not in the database but is present in the working folder.\
 If the database has filtering configured, then all new files must meet the conditions of this filter. Other files are ignored.
 
@@ -69,3 +69,9 @@ The checksum that was calculated for this file and added to the database.
 
 ## ReChecksum
 If during verification the newly calculated checksum does not match the stored one, it is displayed in the ReChecksum column. The ReChecksum can be used to update the stored one. If this is not done, the ReChecksum will not be saved.
+
+## Elapsed (v0.7.0+)
+Displays the time spent on hashing. If less than one millisecond was spent, a value of **0 msec** is displayed.
+
+## Speed (v0.7.0+)
+Average speed of the hashing process calculated based on file **Size** and **Elapsed** time.
