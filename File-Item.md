@@ -1,4 +1,4 @@
-The [[Veretino database | Veretino-Database]] stores the relative paths where files are located in the "working" folder. These paths are the main elements of the database: File Items. Each File Item is assigned its corresponding values: Size, Status, Checksum, ReChecksum.
+The [[Veretino database | Veretino-Database]] stores the relative paths where files are located in the [[working | Working-Folder]] folder. These paths are the main elements of the database: File Items. Each [[File Item | File-Item]] is assigned its corresponding values: Size, Status, Checksum, ReChecksum.
 
 ## Size
 The size of the file associated with the Item. The database does not store this value. The program receives the current value from the file system while opening (parsing) a list of files. In database view mode, the program does not monitor file changes in real time. Therefore, the assigned size remains unchanged until the next time the list is opened.
