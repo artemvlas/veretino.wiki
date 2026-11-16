@@ -4,9 +4,14 @@ Arch/Manjaro
 sudo pacman -S base-devel cmake
 ```
 
-Ubuntu:
+Ubuntu 24.04:
 ```
 sudo apt install build-essential cmake qtbase5-dev libqt5svg5-dev
+```
+
+Ubuntu 26.04:
+```
+sudo apt install build-essential cmake qt6-base-dev libqt6svg6-dev
 ```
 
 ### Build
